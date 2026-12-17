@@ -1,7 +1,3 @@
-- **Diabetes Risk Prediction** (AI, Web Dev)
-  - Description: A web-based diabetes risk prediction system built with FastAPI and NumPy using Fuzzy C-Means (FCM) clustering, First-Order Sugeno Fuzzy Inference, and Least Squares Estimation (LSE) trained on the Pima Indians Diabetes dataset. Evaluates clinical inputs (Glucose, BMI, Age, and Blood Pressure) to compute risk scores, risk categories, cluster memberships, and rule firing strengths via an interactive web interface.
-  - Tech: Python, FastAPI, NumPy, Pydantic, Fuzzy C-Means, Sugeno Fuzzy Inference, HTML, CSS, JavaScript
-
 - **NeedForTeam** (Web Dev, Fullstack)
   - Description: A cross-faculty competition team-matching web platform built for Universitas Diponegoro (UNDIP) students, already used by 80+ users. Enables students to post open team recruitments, filter opportunities by competition category, role, deadline, and cross-faculty requirements, apply for specific roles, manage applications through a dashboard, and receive email notifications.
   - Link: https://needforteam.vercel.app
@@ -40,6 +36,15 @@
   <div class="project-gallery">
     <img class="project-image" src="static/assets/project_img/niikah-1.png" alt="Project preview">
     <img class="project-image" src="static/assets/project_img/niikah-2.png" alt="Project preview">
+  </div>
+
+- **Diabetes Risk Prediction** (AI, Web Dev)
+  - Description: A web-based diabetes risk prediction system built with FastAPI and NumPy using Fuzzy C-Means (FCM) clustering, First-Order Sugeno Fuzzy Inference, and Least Squares Estimation (LSE) trained on the Pima Indians Diabetes dataset. Evaluates clinical inputs (Glucose, BMI, Age, and Blood Pressure) to compute risk scores, risk categories, cluster memberships, and rule firing strengths via an interactive web interface.
+  - Link: https://github.com/haikalimamridha/diabetesfuzzy
+  - Tech: Python, FastAPI, NumPy, Pydantic, Fuzzy C-Means, Sugeno Fuzzy Inference, HTML, CSS, JavaScript
+
+  <div class="project-gallery">
+    <img class="project-image" src="static/assets/project_img/DF-1.png" alt="Project preview">
   </div>
 
 - **LabTrack** (Mobile Dev, AI, Fullstack)
