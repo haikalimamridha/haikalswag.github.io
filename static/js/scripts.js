@@ -265,6 +265,14 @@ function sanitizeMarkdownHtml(html) {
                     const url = new URL(value, window.location.href);
                     if (!allowedUrlProtocols.includes(url.protocol)) {
                         node.removeAttribute(attribute.name);
+                    } else if (
+                        node.tagName === 'A' &&
+                        name === 'href' &&
+                        !value.startsWith('#') &&
+                        ['http:', 'https:'].includes(url.protocol)
+                    ) {
+                        node.setAttribute('target', '_blank');
+                        node.setAttribute('rel', 'noopener noreferrer');
                     }
                 } catch {
                     node.removeAttribute(attribute.name);
